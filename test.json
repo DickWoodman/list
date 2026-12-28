@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "id": "autoFileRunner",
+      "name": "Auto File Runner",
+      "version": "1.0.0",
+      "author": "DickWoodman",
+      "description": "Watches a folder and triggers the workflow when a new file with a chosen extension appears.",
+      "download": "https://github.com/DickWoodman/test0102basie/archive/b56c92cd7ccd4415e840da60b867b49c9a57b22f427a038c0b0b7bb370bce4dc.zip",
+      "requirements": []
+    }
+  ]
+}
